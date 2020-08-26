@@ -10,7 +10,7 @@ If you have referenced this service role directly and you want to retain the ser
 
 Before
 
-`preTrafficHook:
+<pre>preTrafficHook:
     Type: AWS::Serverless::Function
     Properties:
       Handler: hook.lambda_handler
@@ -18,11 +18,12 @@ Before
       DeploymentPreference:
         Enabled: false
         ...
-        Type: Linear10PercentEvery1Minute`
+        Type: Linear10PercentEvery1Minute
+</pre>
 
 After
 
-`preTrafficHook:
+<pre>preTrafficHook:
     Type: AWS::Serverless::Function
     Properties:
       Handler: hook.lambda_handler
@@ -30,7 +31,8 @@ After
       DeploymentPreference:
         Enabled: true
         ...
-        Type: Linear10PercentEvery1Minute`
+        Type: Linear10PercentEvery1Minute
+</pre>
 
 ## SAM cli mitigation plan
 
