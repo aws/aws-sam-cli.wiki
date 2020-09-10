@@ -5,7 +5,8 @@ As of Sept 3, 2020, SAM cli will produce a warning for customers deploying appli
 To address this issue in your application you have two options:
 
 1) set the 'Enabled' property of the DeploymentPreference in your SAM application template to 'true' instead of 'false'. This will no longer create the service role: 
-<pre>preTrafficHook:
+```yaml
+preTrafficHook:
     Type: AWS::Serverless::Function
     Properties:
       ...
@@ -13,10 +14,12 @@ To address this issue in your application you have two options:
         Enabled: false
         Role: arn:aws:iam::123456789999:role/custom-codedeploy-servicerole
         Type: Linear10PercentEvery1Minute
-</pre>
+```
 
 This will still create the service role: 
-<pre>preTrafficHook:
+
+```yaml
+preTrafficHook:
     Type: AWS::Serverless::Function
     Properties:
       ...
@@ -24,7 +27,7 @@ This will still create the service role:
         Enabled: true
         Role: arn:aws:iam::123456789999:role/custom-codedeploy-servicerole
         Type: Linear10PercentEvery1Minute
-</pre>
+```
 
 
 2) change existing references to the extra service role to another manually created service role that will not be removed as a by-product of the application deployment.
