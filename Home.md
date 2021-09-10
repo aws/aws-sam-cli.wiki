@@ -5,6 +5,7 @@ For comprehensive documentation on SAM and SAM cli, please use these links:
 * [Getting started](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
 * [The SAM specification](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-specification.html)
 * [Development Guide](https://github.com/aws/aws-sam-cli/blob/develop/DEVELOPMENT_GUIDE.md)
+* [SAM CLI Roadmap](https://github.com/aws/aws-sam-cli/wiki/SAM-CLI-Roadmap)
 
 ### Current issues
 
