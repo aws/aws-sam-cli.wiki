@@ -2,6 +2,8 @@ The roadmap for the SAM CLI (Serverless Application Model Command Line Interface
 
 Each project begins with an issue describing very high level goals for the project to encourage discourse on it from the community. This will be followed by a RFC (request for comments) to get community feedback on the design if there are multiple options being considered. After considering feedback on the RFC, a final decision will be made on whether to continue work on the project or defer it, and we will update the roadmap with the next steps.
 
+Follow our videos on [serverlessland](https://serverlessland.com/video?tag=AWS%20SAM) to learn what's new in AWS SAM CLI.
+
 Security and stability of the SAM CLI is a top priority. If you think you’ve found a potential security issue, please do not post it in the Issues. Instead, please follow the instructions [here](https://aws.amazon.com/security/vulnerability-reporting/) or email [AWS security directly](mailto:aws-security@amazon.com).
 
 ### Our Core Tenets (which guide prioritization decisions)
