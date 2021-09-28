@@ -1,5 +1,7 @@
 Disclaimer: This feature can change at any time based on customer and stakeholder feedback and prioritization activities. 
 
+Curious about the feature? [Watch the video here](https://t.co/06Fwtlw6aB?amp=1).
+
 We are targeting to release an installable public beta of new AWS SAM CLI features soon, but if you want to get your hands dirty, here is how to setup a local virtual environment to test these features.
 
 For the simplicity, we will clone our projects into `~/sam-beta/` folder. Please feel free to change this directory if you prefer some other place.
