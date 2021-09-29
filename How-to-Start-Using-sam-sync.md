@@ -10,7 +10,7 @@ For the simplicity, we will clone our projects into `~/sam-beta/` folder. Please
 1. Create your project directory and move into it: 
     - `mkdir ~/sam-beta && cd ~/sam-beta`
 2. Clone AWS SAM CLI repository into that directory and checkout accelerate branch:
-    - `git clone https://github.com/aws/aws-sam-cli.git && git checkout accelerate`
+    - `git clone https://github.com/aws/aws-sam-cli.git && cd aws-sam-cli && git checkout accelerate`
 3. Create a python virtual environment into that directory and activate it. Prefer using python3.8.
     - `python -m venv .venv-beta && source .venv-beta/bin/activate`
 4. Install development version of SAM CLI into newly created virtual environment;
