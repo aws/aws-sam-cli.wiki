@@ -28,11 +28,14 @@ So in order to use this new lambda builders with the development version of SAM 
     - `cd ~/sam-beta && source .venv-beta/bin/activate`
 2. Clone AWS Lambda Builders into your previously created workspace:
     - `git clone https://github.com/aws/aws-lambda-builders.git && cd aws-lambda-builders`
-3. Checkout incremental build development branch
-    - `git checkout dependency-parameters`
-4. Install lambda builders into current virtual environment
-    - `pip install .`
-5. Now `samdev build --cached` and `samdev sync` commands should be using incremental build.
+3. Install lambda builders into current virtual environment
+    - `pip install -e .`
+4. Update lambda builders version in SAM CLI
+    - Go to folder where SAM CLI is cloned on your local machine
+    - Open `requiremenents/base.txt` in previously cloned SAM CLI
+    - Update `aws_lambda_builders` version to `1.9.0`
+    - Run `make init`
+4. Now `samdev build --cached` and `samdev sync` commands should be using incremental build.
 
 ## Feedback/Comments?
 
