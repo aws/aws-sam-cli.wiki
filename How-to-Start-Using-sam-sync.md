@@ -6,6 +6,8 @@ Curious about the feature? [Watch the video here](https://t.co/06Fwtlw6aB?amp=1)
 
 Read the announcement [blog post here](https://aws.amazon.com/blogs/compute/accelerating-serverless-development-with-aws-sam-accelerate/).
 
+[Feature documentation](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/accelerate-getting-started.html).
+
 ## Feedback/Comments?
 
 If you have feedback or comments, please leave them in this [tracking issue](https://github.com/aws/aws-sam-cli/issues/3264).
