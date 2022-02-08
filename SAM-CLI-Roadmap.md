@@ -37,7 +37,7 @@ SAM Accelerate (cloud based development) was [launched in Beta](https://aws.amaz
 * 🛠️ Native support for NodeJS projects with ESBuild
 * 🛠️ Enable [SAM Accelerate on CDK](https://github.com/aws/aws-sam-cli/issues/3264)
 * 🛠️ Enable [SAM Accelerate on Nested Stacks](https://github.com/aws/aws-sam-cli/issues/3264)
-* 🔍 Support for more resources in SAM sync (e.g. AppSync) [TODO link] https://github.com/aws/aws-sam-cli/issues/3264
+* 🔍 Support for more resources in [SAM sync](https://github.com/aws/aws-sam-cli/issues/3264) (e.g. AppSync)
 * 🔍 Collaborative Environments - Accelerated development in a shared account 
 * 👂🏽 Exploring ideas on [testing Serverless applications in the cloud](https://github.com/aws/aws-sam-cli/issues/3631)
 
