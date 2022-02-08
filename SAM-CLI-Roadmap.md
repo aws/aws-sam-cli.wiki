@@ -1,4 +1,4 @@
-The roadmap for the SAM CLI (Serverless Application Model Command Line Interface) reflects customer conversations and interactions on Github, Stack Overflow, and Twitter. This document outlines the high level direction we are working towards, and for each project there is a tracking issue where you can leave feedback. We update this doc on a monthly basis to reflect any changing priorities.
+The roadmap for the SAM CLI (Serverless Application Model Command Line Interface) reflects customer conversations and interactions on Github, Stack Overflow, and Twitter. This document outlines the high level direction we are working towards, and for each project there is a tracking issue where you can leave feedback. We update this doc on a periodic basis to reflect any changing priorities.
 
 Each project begins with an issue describing very high level goals for the project to encourage discourse on it from the community. This will be followed by a RFC (request for comments) to get community feedback on the design if there are multiple options being considered. After considering feedback on the RFC, a final decision will be made on whether to continue work on the project or defer it, and we will update the roadmap with the next steps.
 
@@ -27,21 +27,29 @@ Mark | Description
 Don’t see something you really wanted? [Create an Issue](https://github.com/aws/aws-sam-cli/issues/new?assignees=&labels=&template=Feature_request.md&title=) here to make a new feature request! 
 
 ### Themes
-#### Cloud based development
-SAM CLI will continuously sync your local changes with your AWS developer account, making sure the AWS resources defined in your application in the AWS cloud are up to date and ready for testing, and your deployed application code reflects what’s in your local IDE. As part of this development experience, we will also pull aggregated logs from AWS CloudWatch and add the ability to pull AWS X-Ray traces. We are also designing `environments` which is a construct tied to an AWS account and stack name, so you can define your developer environments with user friendly names and switch between them quickly. Click on the linked issues to learn more and leave your comments.
+#### Community Engagement
+We are working on improving our issue/PR response times. Listening and working with the open source community is really important to us. If you would like to give us your feedback on how we are doing, you can [comment/vote on this issue](https://github.com/aws/aws-sam-cli/issues/3632). Also feel free to reach our [developer advocate](https://twitter.com/edjgeek) or [product owner](https://twitter.com/praneetaprakash) via Twitter. To report a bug or create a feature request, [create an issue here](https://github.com/aws/aws-sam-cli/issues/new?assignees=&labels=&template=Feature_request.md&title=).
 
-* 🛠️ [sam sync](https://github.com/aws/aws-sam-cli/issues/3264) - keep your development workspace in sync with the AWS cloud
-* 🛠️ [sam logs](https://github.com/aws/aws-sam-cli/issues/3264) - pull aggregated logs from multiple AWS services 
-* 🛠️ [sam trace](https://github.com/aws/aws-sam-cli/issues/3264) - pull x-ray traces for your application
-* 🔍 [sam env](https://github.com/aws/aws-sam-cli/issues/3264) - create a dev environment to iterate quickly in as you develop your application
+#### Speed up development
+SAM Accelerate (cloud based development) was [launched in Beta](https://aws.amazon.com/blogs/compute/accelerating-serverless-development-with-aws-sam-accelerate/?sc_icampaign=launch_sam-accelerate&sc_ichannel=ha&sc_icontent=awssm-9887_launch&sc_iplace=ribbon&trk=ha_awssm-9887_launch) in October 2021! The ability to quickly test your changes in the cloud shortens the development loop significantly, and this year we are adding more features to make it even more powerful. Have you tried it yet? Leave your feedback in [this issue](https://github.com/aws/aws-sam-cli/issues/3264). We want to hear from you about the challenges in testing Serverless applications. Please comment on [this issue](https://github.com/aws/aws-sam-cli/issues/3631) or reach out to our [product owner](https://twitter.com/praneetaprakash) to set up a call.
+
+
+* 🛠️ Native support for NodeJS projects with ESBuild
+* 🛠️ Enable [SAM Accelerate on CDK](https://github.com/aws/aws-sam-cli/issues/3264)
+* 🛠️ Enable [SAM Accelerate on Nested Stacks](https://github.com/aws/aws-sam-cli/issues/3264)
+* 🔍 Support for more resources in SAM sync (e.g. AppSync) [TODO link] https://github.com/aws/aws-sam-cli/issues/3264
+* 🔍 Collaborative Environments - Accelerated development in a shared account 
+* 👂🏽 Exploring ideas on [testing Serverless applications in the cloud](https://github.com/aws/aws-sam-cli/issues/3631)
 
 
 #### Support popular IaC tools
-We are exploring ways to enable running `sam build`, `sam package` and `sam local` and in the near future, `sam sync --watch`, on your Terraform/CDK project. Click on the linked issues to learn more and leave your comments.
+SAM CLI is a tool that specializes in speeding up your serverless development, and our vision is to make it work with popular IaC tools. We launched CDK integration that lets you locally invoke your CDK Lambda functions and API Gateways, but that is just the beginning. 
 
-* 🛫 [CDK support](https://github.com/aws/aws-sam-cli/issues/3242)
-* 👂🏽 [Terraform integration RFC](https://github.com/aws/aws-sam-cli/issues/3154)
-
+* 🛠️ Enable [SAM Accelerate on CDK](https://github.com/aws/aws-sam-cli/issues/3264)
+* 🔍 [Terraform integration](https://github.com/aws/aws-sam-cli/issues/3154)
+* 🔍 Run SAM Transform locally
+* 🔍 [Next steps for the SAM Transform](https://github.com/aws/serverless-application-model/issues/2319)
+* 🚀 [SAM local on CDK applications](https://aws.amazon.com/about-aws/whats-new/2022/01/aws-serverless-application-model-sam-cli-aws-cloud-development-kit-cdk/)
 
 #### Plugin interfaces
 In addition to supporting the popular IaC frameworks, we are exploring adding a plugin interface to add the ability to run SAM CLI on your existing projects without having to change the infrastructure code, and use features like `sam sync --watch` to quickly iterate over the function code. You can build plugins to extend local testing functionality by adding emulators, and add custom code in SAM CLI workflows. Click on the linked issues to learn more and leave your comments.
@@ -50,16 +58,10 @@ In addition to supporting the popular IaC frameworks, we are exploring adding a 
 * 🔍 [Local emulator plugins](https://github.com/aws/aws-sam-cli/issues/3265) - build plugins that can be run with sam invoke local
 * 🔍 [Workflow customization](https://github.com/aws/aws-sam-cli/issues/3265) - build plugins to add custom code in the SAM CLI workflow
 
+#### CI/CD
+In 2021, we launched [sam pipelines](https://aws.amazon.com/blogs/compute/introducing-aws-sam-pipelines-automatically-generate-deployment-pipelines-for-serverless-applications/) which helps you create cross-account and cross-region pipelines that follow AWS' best practices. To help build better integrations with CI/CD systems, we launched [CI container images](https://aws.amazon.com/about-aws/whats-new/2021/06/new-tools-to-simplify-continuous-integration-systems/) and [setup-sam GitHub Actions](https://aws.amazon.com/about-aws/whats-new/2021/06/configure-github-actions-workflows-with-new-github-action-for-building-serverless-applications/). 
 
-#### Application testing and delivery
-SAM Pipelines helps you create CI/CD (Continuous Integration/ Continuous Delivery) pipelines for serverless applications with Jenkins, GitLab, GitHub Actions, and AWS CodePipeline. It comes pre-packaged with a set of default pipeline templates for all supported systems that showcase AWS best practices for secure, multi-account and multi-region deployments.
-We are identifying ways to make it easier for you to write integration tests to test your application’s integration with AWS managed services. If you have thoughts on this, we would like to hear them in the linked issue! 
-
-* 🚀 [sam pipelines](https://aws.amazon.com/blogs/compute/introducing-aws-sam-pipelines-automatically-generate-deployment-pipelines-for-serverless-applications/) - creating cross-account and cross-region pipelines that follow AWS' best practices
-* 🚀 [CI container images](https://aws.amazon.com/about-aws/whats-new/2021/06/new-tools-to-simplify-continuous-integration-systems/)
-* 🚀 [setup-sam GitHub Actions](https://aws.amazon.com/about-aws/whats-new/2021/06/configure-github-actions-workflows-with-new-github-action-for-building-serverless-applications/)
-* 🔍 Exploring ideas on how we can improve the [serverless integration test](https://github.com/aws/aws-sam-cli/issues/3266) experience
-
+* 👂🏽 [Feedback on SAM pipelines](https://github.com/aws/aws-sam-cli/issues/3633)
 
 * * *
 
