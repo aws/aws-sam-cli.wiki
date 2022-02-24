@@ -34,7 +34,7 @@ We are working on improving our issue/PR response times. Listening and working w
 SAM Accelerate (cloud based development) was [launched in Beta](https://aws.amazon.com/blogs/compute/accelerating-serverless-development-with-aws-sam-accelerate/?sc_icampaign=launch_sam-accelerate&sc_ichannel=ha&sc_icontent=awssm-9887_launch&sc_iplace=ribbon&trk=ha_awssm-9887_launch) in October 2021! The ability to quickly test your changes in the cloud shortens the development loop significantly, and this year we are adding more features to make it even more powerful. Have you tried it yet? Leave your feedback in [this issue](https://github.com/aws/aws-sam-cli/issues/3264). We want to hear from you about the challenges in testing Serverless applications. Please comment on [this issue](https://github.com/aws/aws-sam-cli/issues/3631) or reach out to our [product owner](https://twitter.com/praneetaprakash) to set up a call.
 
 
-* 🛠️ Native support for NodeJS projects with ESBuild
+* 🛫 Native support for NodeJS projects with ESBuild
 * 🛠️ Enable [SAM Accelerate on CDK](https://github.com/aws/aws-sam-cli/issues/3264)
 * 🛠️ Enable [SAM Accelerate on Nested Stacks](https://github.com/aws/aws-sam-cli/issues/3264)
 * 🔍 Support for more resources in [SAM sync](https://github.com/aws/aws-sam-cli/issues/3264) (e.g. AppSync)
