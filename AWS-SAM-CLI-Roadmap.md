@@ -58,7 +58,7 @@ SAM Accelerate (cloud based development) was [launched in GA](https://docs.aws.a
 * 🚦SAM Accelerate lifecycle hooks, remote invoke, and AppSync support (RFC(s) coming soon!)
 
 #### Support popular IaC tools
-SAM CLI is a tool that specializes in speeding up your serverless development, and our vision is to make it work with popular IaC tools. We launched CDK integration that lets you locally invoke your CDK Lambda functions and API Gateways, but that is just the beginning. To give us feedback on the Terraform support and help shape the product roadmap, please [give us feedback here](https://github.com/aws/aws-sam-cli/issues/3154) 
+SAM CLI is a tool that specializes in speeding up your serverless development, and our vision is to make it work with popular IaC tools. We launched CDK integration that lets you locally invoke your CDK Lambda functions and API Gateways, but that is just the beginning. To give us feedback on the Terraform support and help shape the product roadmap, please [give us feedback here](https://github.com/aws/aws-sam-cli/discussions/4553) 
 
 * 🛫 [SAM local on Terraform in Beta](https://aws.amazon.com/blogs/compute/better-together-aws-sam-cli-and-hashicorp-terraform/), [video here](https://www.youtube.com/live/xUag7BSv6iE?feature=share)
 
