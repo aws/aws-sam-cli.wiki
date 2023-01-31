@@ -30,38 +30,55 @@ Don’t see something you really wanted? [Create an Issue](https://github.com/aw
 #### Community Engagement
 We are working on improving our issue/PR response times. Listening and working with the open source community is really important to us. If you would like to give us your feedback on how we are doing, you can [comment/vote on this issue](https://github.com/aws/aws-sam-cli/issues/3632). Also feel free to reach our [developer advocate](https://twitter.com/edjgeek) or [product owner](https://twitter.com/praneetaprakash) via Twitter. To report a bug or create a feature request, [create an issue here](https://github.com/aws/aws-sam-cli/issues/new?assignees=&labels=&template=Feature_request.md&title=).
 
+#### Visually Build SAM applications with AWS Application Composer (Preview)
+In re:Invent 2022, AWS launched [Application composer](https://aws.amazon.com/application-composer/), a visual canvas on the AWS console which includes support for building SAM applications using a drag and drop visual interface, as well as visualize an existing SAM or CloudFormation template by connecting your browser to your file system. 
+
+* 🛫 [Re:Invent talk on using Application Composer](https://www.youtube.com/watch?v=txzU1Go9oxc)
+
+![use-your-ide-and-tool](https://user-images.githubusercontent.com/1148878/210876332-c50f7bf2-fdbb-41b4-b312-4a7558d23a44.gif)
+
+#### User Experience
+We are working on improving the core user experience on SAM CLI and would love to hear from the community on the pain points in [this tracking issue](https://github.com/aws/aws-sam-cli/issues/4639)
+
+* 🚀 Improving the SAM CLI installation experience - [One-click install here](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html)
+* 👂🏽 `sam config` (https://github.com/aws/aws-sam-cli/discussions/4591)
+* 🛠️ `sam list` - show stack/resource details (coming soon!)
+* 🚀 `sam validate --lint` [cfn-lint support in AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/validate-cfn-lint.html)
+
 #### Speed up development
-SAM Accelerate (cloud based development) was [launched in Beta](https://aws.amazon.com/blogs/compute/accelerating-serverless-development-with-aws-sam-accelerate/?sc_icampaign=launch_sam-accelerate&sc_ichannel=ha&sc_icontent=awssm-9887_launch&sc_iplace=ribbon&trk=ha_awssm-9887_launch) in October 2021! The ability to quickly test your changes in the cloud shortens the development loop significantly, and this year we are adding more features to make it even more powerful. Have you tried it yet? Leave your feedback in [this issue](https://github.com/aws/aws-sam-cli/issues/3264). We want to hear from you about the challenges in testing Serverless applications. Please comment on [this issue](https://github.com/aws/aws-sam-cli/issues/3631) or reach out to our [product owner](https://twitter.com/praneetaprakash) to set up a call.
+SAM Accelerate (cloud based development) was [launched in GA](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/accelerate.html) in July 2022! The ability to quickly test your changes in the cloud shortens the development loop significantly. 
 
-
-* 🛫 Native support for NodeJS projects with ESBuild
-* 🛠️ Enable [SAM Accelerate on CDK](https://github.com/aws/aws-sam-cli/issues/3264)
-* 🛠️ Enable [SAM Accelerate on Nested Stacks](https://github.com/aws/aws-sam-cli/issues/3264)
-* 🔍 Support for more resources in [SAM sync](https://github.com/aws/aws-sam-cli/issues/3264) (e.g. AppSync)
-* 🔍 Collaborative Environments - Accelerated development in a shared account 
-* 👂🏽 Exploring ideas on [testing Serverless applications in the cloud](https://github.com/aws/aws-sam-cli/issues/3631)
-
+* 🚀 Native support for [NodeJS projects with ESBuild](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/serverless-sam-cli-using-build-typescript.html)
+* 🚀 Enable fast cloud testing - [SAM Accelerate on Nested Stacks](https://aws.amazon.com/blogs/compute/speeding-up-incremental-changes-with-aws-sam-accelerate-and-nested-stacks/)
+* 🛠️ Integration testing Serverless apps. [Leave comments here](https://github.com/aws/aws-sam-cli/issues/3631)
+* 🚀 [SAM Accelerate container build support and `sam sync --watch --code`](https://github.com/aws/aws-sam-cli/releases/tag/v1.60.0)
+* 🚦 [Custom authorizer support]([https://github.com/aws/aws-sam-cli/discussions/4619](https://github.com/aws/aws-sam-cli/issues/137) (https://github.com/aws/aws-sam-cli/issues/137)) for API Gateway emulation (sam local start-api)
+* 🛠️ [Build in source directory](https://github.com/aws/aws-sam-cli/discussions/4537) to significantly speed up node builds
+* 🚀 [SAM Accelerate on the IDE toolkits](https://aws.amazon.com/blogs/developer/faster-iteration-experience-for-sam-applications-in-the-aws-toolkit-for-jetbrains-and-vs-code/)
+* 🚦SAM Accelerate lifecycle hooks, remote invoke, and AppSync support (RFC(s) coming soon!)
 
 #### Support popular IaC tools
-SAM CLI is a tool that specializes in speeding up your serverless development, and our vision is to make it work with popular IaC tools. We launched CDK integration that lets you locally invoke your CDK Lambda functions and API Gateways, but that is just the beginning. 
+SAM CLI is a tool that specializes in speeding up your serverless development, and our vision is to make it work with popular IaC tools. We launched CDK integration that lets you locally invoke your CDK Lambda functions and API Gateways, but that is just the beginning. To give us feedback on the Terraform support and help shape the product roadmap, please [give us feedback here](https://github.com/aws/aws-sam-cli/issues/3154) 
 
-* 🛠️ Enable [SAM Accelerate on CDK](https://github.com/aws/aws-sam-cli/issues/3264)
-* 🔍 [Terraform integration](https://github.com/aws/aws-sam-cli/issues/3154)
-* 🔍 Run SAM Transform locally
-* 🔍 [Next steps for the SAM Transform](https://github.com/aws/serverless-application-model/issues/2319)
-* 🚀 [SAM local on CDK applications](https://aws.amazon.com/about-aws/whats-new/2022/01/aws-serverless-application-model-sam-cli-aws-cloud-development-kit-cdk/)
+* 🛫 [SAM local on Terraform in Beta](https://aws.amazon.com/blogs/compute/better-together-aws-sam-cli-and-hashicorp-terraform/), [video here](https://www.youtube.com/live/xUag7BSv6iE?feature=share)
 
-#### Plugin interfaces
-In addition to supporting the popular IaC frameworks, we are exploring adding a plugin interface to add the ability to run SAM CLI on your existing projects without having to change the infrastructure code, and use features like `sam sync --watch` to quickly iterate over the function code. You can build plugins to extend local testing functionality by adding emulators, and add custom code in SAM CLI workflows. Click on the linked issues to learn more and leave your comments.
-
-* 🔍 [IaC plugins](https://github.com/aws/aws-sam-cli/issues/3265) - extend SAM CLI to be able to parse infrastructure code on other platforms
-* 🔍 [Local emulator plugins](https://github.com/aws/aws-sam-cli/issues/3265) - build plugins that can be run with sam invoke local
-* 🔍 [Workflow customization](https://github.com/aws/aws-sam-cli/issues/3265) - build plugins to add custom code in the SAM CLI workflow
 
 #### CI/CD
-In 2021, we launched [sam pipelines](https://aws.amazon.com/blogs/compute/introducing-aws-sam-pipelines-automatically-generate-deployment-pipelines-for-serverless-applications/) which helps you create cross-account and cross-region pipelines that follow AWS' best practices. To help build better integrations with CI/CD systems, we launched [CI container images](https://aws.amazon.com/about-aws/whats-new/2021/06/new-tools-to-simplify-continuous-integration-systems/) and [setup-sam GitHub Actions](https://aws.amazon.com/about-aws/whats-new/2021/06/configure-github-actions-workflows-with-new-github-action-for-building-serverless-applications/). 
+We launched [sam pipelines](https://aws.amazon.com/blogs/compute/introducing-aws-sam-pipelines-automatically-generate-deployment-pipelines-for-serverless-applications/) which helps you create cross-account and cross-region pipelines that follow AWS' best practices. To help build better integrations with CI/CD systems, we launched [CI container images ](https://aws.amazon.com/about-aws/whats-new/2021/06/new-tools-to-simplify-continuous-integration-systems/)(https://aws.amazon.com/about-aws/whats-new/2021/06/new-tools-to-simplify-continuous-integration-systems/)and [setup-sam GitHub Actions](https://aws.amazon.com/about-aws/whats-new/2021/06/configure-github-actions-workflows-with-new-github-action-for-building-serverless-applications/) (https://aws.amazon.com/about-aws/whats-new/2021/06/configure-github-actions-workflows-with-new-github-action-for-building-serverless-applications/). 
 
-* 👂🏽 [Feedback on SAM pipelines](https://github.com/aws/aws-sam-cli/issues/3633)
+* 🚀 [OIDC support](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/deploying-with-oidc.html) for GitHub Actions, GitLab and BitBucket
+* 🚀 Get started with a [Monorepo pipeline template](https://github.com/aws/aws-sam-cli-pipeline-init-templates/tree/main/AWS-CodePipeline/sam-monorepo-pipeline-template)
+
+
+#### Educational content
+To make serverless more accessible and easier to understand, we publish educational content like blog posts, videos and workshops. Here are some from AWS.
+
+* [Workshop] [The Complete AWS SAM Workshop](https://s12d.com/jKo46elk)
+* [Blogpost] [Application Composer](https://aws.amazon.com/blogs/compute/visualize-and-create-your-serverless-workloads-with-aws-application-composer/)
+* [Blogpost] [Better together - AWS SAM and Hashicorp Terraform](https://aws.amazon.com/blogs/compute/better-together-aws-sam-cli-and-hashicorp-terraform/), [video here](https://www.youtube.com/live/xUag7BSv6iE?feature=share)
+* [Blogpost] [SAM Accelerate on Nested Stacks](https://s12d.com/wt1ajjwB)
+* [Videos] [AWS SAM on ServerlessLand](https://serverlessland.com/video?services=AWS+SAM)
+* [re:Invent Content] Search through [all content here](https://awsstash.com/)
 
 * * *
 
