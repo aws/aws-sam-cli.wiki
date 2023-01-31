@@ -41,7 +41,7 @@ In re:Invent 2022, AWS launched [Application composer](https://aws.amazon.com/ap
 We are working on improving the core user experience on SAM CLI and would love to hear from the community on the pain points in [this tracking issue](https://github.com/aws/aws-sam-cli/issues/4639)
 
 * 🚀 Improving the SAM CLI installation experience - [One-click install here](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html)
-* 👂🏽 `sam config` (https://github.com/aws/aws-sam-cli/discussions/4591)
+* 👂🏽 `sam config` [Improving the configuration file devex](https://github.com/aws/aws-sam-cli/discussions/4591)
 * 🛠️ `sam list` - show stack/resource details (coming soon!)
 * 🚀 `sam validate --lint` [cfn-lint support in AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/validate-cfn-lint.html)
 
