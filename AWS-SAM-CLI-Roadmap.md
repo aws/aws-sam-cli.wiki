@@ -74,6 +74,7 @@ We launched [sam pipelines](https://aws.amazon.com/blogs/compute/introducing-aws
 To make serverless more accessible and easier to understand, we publish educational content like blog posts, videos and workshops. Here are some from AWS.
 
 * [Workshop] [The Complete AWS SAM Workshop](https://s12d.com/jKo46elk)
+* [Workshop] [AWS Serverless Developer Experience](https://catalog.us-east-1.prod.workshops.aws/workshops/9a27e484-7336-4ed0-8f90-f2747e4ac65c/en-US)
 * [Blogpost] [Application Composer](https://aws.amazon.com/blogs/compute/visualize-and-create-your-serverless-workloads-with-aws-application-composer/)
 * [Blogpost] [Better together - AWS SAM and Hashicorp Terraform](https://aws.amazon.com/blogs/compute/better-together-aws-sam-cli-and-hashicorp-terraform/), [video here](https://www.youtube.com/live/xUag7BSv6iE?feature=share)
 * [Blogpost] [SAM Accelerate on Nested Stacks](https://s12d.com/wt1ajjwB)
