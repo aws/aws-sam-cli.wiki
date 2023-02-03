@@ -42,7 +42,7 @@ We are working on improving the core user experience on SAM CLI and would love t
 
 * 🚀 Improving the SAM CLI installation experience - [One-click install here](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/install-sam-cli.html)
 * 👂🏽 `sam config` [Improving the configuration file dev-ex](https://github.com/aws/aws-sam-cli/discussions/4591)
-* 🛠️ `sam list` - show stack/resource details (coming soon!)
+* 🚀 `sam list` - [show stack/resource details](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-cli-command-reference-sam-list.html)
 * 🚀 `sam validate --lint` [cfn-lint support in AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/validate-cfn-lint.html)
 
 #### Speed up development
