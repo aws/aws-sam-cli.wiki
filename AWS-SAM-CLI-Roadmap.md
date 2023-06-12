@@ -52,10 +52,12 @@ SAM Accelerate (cloud based development) was [launched in GA](https://docs.aws.a
 * 🚀 Enable fast cloud testing - [SAM Accelerate on Nested Stacks](https://aws.amazon.com/blogs/compute/speeding-up-incremental-changes-with-aws-sam-accelerate-and-nested-stacks/)
 * 🛠️ Integration testing Serverless apps. [Leave comments here](https://github.com/aws/aws-sam-cli/issues/3631)
 * 🚀 [SAM Accelerate container build support and `sam sync --watch --code`](https://github.com/aws/aws-sam-cli/releases/tag/v1.60.0)
-* 🛠️ [Custom authorizer support]([https://github.com/aws/aws-sam-cli/discussions/4619](https://github.com/aws/aws-sam-cli/issues/137) (https://github.com/aws/aws-sam-cli/issues/137)) for API Gateway emulation (sam local start-api)
+* 🚀 [Custom authorizer support]([https://github.com/aws/aws-sam-cli/discussions/4619](https://github.com/aws/aws-sam-cli/issues/137) (https://github.com/aws/aws-sam-cli/issues/137)) for API Gateway emulation (sam local start-api)
 * 🛠️ [Build in source directory](https://github.com/aws/aws-sam-cli/discussions/4537) to significantly speed up node builds
 * 🚀 [SAM Accelerate on the IDE toolkits](https://aws.amazon.com/blogs/developer/faster-iteration-experience-for-sam-applications-in-the-aws-toolkit-for-jetbrains-and-vs-code/)
-* 🚦 SAM Accelerate lifecycle hooks, remote invoke, and AppSync support (RFC(s) coming soon!)
+* 🛠️ [SAM Remote Invoke](https://github.com/aws/aws-sam-cli/discussions/5018)
+* 🚦 [SAM Accelerate lifecycle hooks](https://github.com/aws/aws-sam-cli/discussions/5061)
+* 🚦 AppSync support (RFC coming soon!)
 
 #### Support popular IaC tools
 SAM CLI is a tool that specializes in speeding up your serverless development, and our vision is to make it work with popular IaC tools. We launched CDK integration that lets you locally invoke your CDK Lambda functions and API Gateways, but that is just the beginning. To give us feedback on the Terraform support and help shape the product roadmap, please [give us feedback here](https://github.com/aws/aws-sam-cli/discussions/4553) 
